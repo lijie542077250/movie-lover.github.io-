@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的电影推荐 | 影单分享</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: Arial, sans-serif; 
+            background: linear-gradient(to bottom, #1a1a2e, #16213e);
+            color: white;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            padding: 40px;
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #00b4d8;
+            font-size: 2.5em;
+        }
+        .movie-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        .movie-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            overflow: hidden;
+            padding: 20px;
+        }
+        .movie-card h3 {
+            color: #4cc9f0;
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            color: #90e0ef;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 我的电影推荐网站</h1>
+            <p>网页设计课程作业 | 精选三部好电影</p>
+        </header>
+
+        <div class="movie-grid">
+            <div class="movie-card">
+                <h3>《肖申克的救赎》</h3>
+                <p><strong>类型：</strong>剧情</p>
+                <p><strong>年份：</strong>1994</p>
+                <p><strong>评分：</strong>⭐️⭐️⭐️⭐️⭐️</p>
+                <p><strong>推荐理由：</strong>关于希望和自由的经典之作，教会我们永不放弃。</p>
+            </div>
+
+            <div class="movie-card">
+                <h3>《你的名字。》</h3>
+                <p><strong>类型：</strong>动画/爱情</p>
+                <p><strong>年份：</strong>2016</p>
+                <p><strong>评分：</strong>⭐️⭐️⭐️⭐️☆</p>
+                <p><strong>推荐理由：</strong>画面超美，故事感人，适合放松心情。</p>
+            </div>
+
+            <div class="movie-card">
+                <h3>《星际穿越》</h3>
+                <p><strong>类型：</strong>科幻</p>
+                <p><strong>年份：</strong>2014</p>
+                <p><strong>评分：</strong>⭐️⭐️⭐️⭐️⭐️</p>
+                <p><strong>推荐理由：</strong>科幻与亲情的完美结合，视觉效果震撼。</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2024 我的电影推荐网站</p>
+            <p>网页设计课程作业 | GitHub Pages 托管</p>
+        </footer>
+    </div>
+</body>
+</html>
